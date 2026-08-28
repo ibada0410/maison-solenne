@@ -31,7 +31,9 @@ export function useInView<T extends HTMLElement = HTMLDivElement>({
 
     const io = new IntersectionObserver(
       ([entry]) => {
-        if (entry.isIntersecting) {
+        // Reveal when visible, or when the element is already above the viewport
+        // (deep link, refresh with scroll restoration, an instant jump to bottom).
+        if (entry.isIntersecting || entry.boundingClientRect.bottom <= 0) {
           setInView(true);
           if (once) io.disconnect();
         } else if (!once) {
