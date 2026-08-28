@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { site } from "@/content/site";
 import { fontVariables } from "./fonts";
 import { SmoothScroll } from "@/components/providers/SmoothScroll";
-import { Cursor } from "@/components/providers/Cursor";
 import { Header } from "@/components/site/Header";
 import { Footer } from "@/components/site/Footer";
 import { CartDrawer } from "@/components/cart/CartDrawer";
@@ -38,7 +37,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Footer />
         </SmoothScroll>
         <CartDrawer />
-        <Cursor />
       </body>
     </html>
   );

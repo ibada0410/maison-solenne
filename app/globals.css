@@ -354,67 +354,6 @@ select {
 }
 
 /* =============================================================================
-   Custom cursor
-   ========================================================================== */
-
-html[data-cursor-mode="custom"],
-html[data-cursor-mode="custom"] a,
-html[data-cursor-mode="custom"] button,
-html[data-cursor-mode="custom"] [data-cursor] {
-  cursor: none;
-}
-html[data-cursor-mode="custom"] input,
-html[data-cursor-mode="custom"] textarea,
-html[data-cursor-mode="custom"] [contenteditable] {
-  cursor: text;
-}
-
-.cursor-ring {
-  position: fixed;
-  top: 0;
-  left: 0;
-  z-index: var(--z-cursor);
-  width: 34px;
-  height: 34px;
-  margin: 0;
-  pointer-events: none;
-  border: 1px solid color-mix(in srgb, var(--ink) 45%, transparent);
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  mix-blend-mode: difference;
-  transition:
-    width var(--dur-fast) var(--ease-lux),
-    height var(--dur-fast) var(--ease-lux),
-    opacity var(--dur-fast) var(--ease-lux),
-    background-color var(--dur-fast) var(--ease-lux),
-    border-color var(--dur-fast) var(--ease-lux);
-}
-.cursor-ring[data-active] {
-  width: 68px;
-  height: 68px;
-  border-color: transparent;
-  background: color-mix(in srgb, var(--champagne) 92%, white);
-}
-.cursor-ring__label {
-  font-family: var(--font-sans);
-  font-size: 0.6rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--ink);
-  opacity: 0;
-  transform: scale(0.8);
-  transition:
-    opacity var(--dur-fast) var(--ease-lux),
-    transform var(--dur-fast) var(--ease-lux);
-}
-.cursor-ring[data-has-label] .cursor-ring__label {
-  opacity: 1;
-  transform: none;
-}
-
-/* =============================================================================
    Lenis smooth scroll
    ========================================================================== */
 
