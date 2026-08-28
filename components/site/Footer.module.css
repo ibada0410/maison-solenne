@@ -1,0 +1,126 @@
+.footer {
+  background: var(--ink);
+  color: var(--ivory);
+  padding-block: clamp(3.5rem, 6vw, 6rem) 2rem;
+}
+
+.top {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: clamp(2.5rem, 6vw, 6rem);
+  padding-bottom: clamp(3rem, 6vw, 5rem);
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  letter-spacing: 0.16em;
+  text-indent: 0.16em;
+  display: block;
+  line-height: 1;
+}
+.note {
+  margin-top: 1.25rem;
+  color: var(--muted-ink);
+  font-family: var(--font-editorial);
+  font-size: var(--fs-body-l);
+  max-width: 26ch;
+}
+
+.news {
+  margin-top: 2.5rem;
+  max-width: 26rem;
+}
+.newsRow {
+  margin-top: 0.6rem;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid color-mix(in srgb, var(--ivory) 28%, transparent);
+}
+.newsInput {
+  flex: 1;
+  background: none;
+  border: 0;
+  padding: 0.7rem 0;
+  color: var(--ivory);
+  outline: none;
+}
+.newsInput::placeholder {
+  color: color-mix(in srgb, var(--ivory) 40%, transparent);
+}
+.newsBtn {
+  font-size: 0.75rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--champagne);
+  padding: 0.5rem 0 0.5rem 1rem;
+}
+.newsMsg {
+  margin-top: 0.6rem;
+  min-height: 1.2em;
+  font-size: 0.8rem;
+  color: var(--muted-ink);
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+.col ul {
+  list-style: none;
+  margin: 1rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+.col a {
+  font-size: 0.9rem;
+  color: var(--muted-ink);
+  transition: color var(--dur-fast) var(--ease-lux);
+}
+.col a:hover {
+  color: var(--ivory);
+}
+
+.bottom {
+  padding-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.legalNote {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  font-size: 0.78rem;
+  color: var(--muted-ink);
+}
+.legal {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+  margin: 0;
+  padding: 0;
+  font-size: 0.78rem;
+}
+.legal a {
+  color: var(--muted-ink);
+  transition: color var(--dur-fast) var(--ease-lux);
+}
+.legal a:hover {
+  color: var(--ivory);
+}
+
+@media (max-width: 820px) {
+  .top {
+    grid-template-columns: 1fr;
+  }
+  .cols {
+    grid-template-columns: 1fr 1fr;
+  }
+}

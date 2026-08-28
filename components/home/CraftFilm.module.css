@@ -1,0 +1,112 @@
+.craft {
+  position: relative;
+  background: var(--ink);
+  color: var(--ivory);
+}
+
+.pin {
+  position: relative;
+  height: 100svh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  isolation: isolate;
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  z-index: -2;
+  opacity: 0;
+  visibility: hidden;
+}
+.layerImg {
+  position: absolute;
+  inset: 0;
+  display: block;
+  transform: scale(1.12);
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    to right,
+    rgba(11, 11, 10, 0.78) 0%,
+    rgba(11, 11, 10, 0.35) 55%,
+    rgba(11, 11, 10, 0.55) 100%
+  );
+}
+
+.overlay {
+  position: relative;
+  width: 100%;
+}
+.words {
+  position: relative;
+  margin-top: clamp(1.5rem, 5vh, 3rem);
+  min-height: 42vh;
+}
+.word {
+  position: absolute;
+  inset: 0 auto auto 0;
+  opacity: 0;
+  visibility: hidden;
+}
+.word h3 {
+  font-family: var(--font-display);
+  font-size: clamp(3.5rem, 14vw, 12rem);
+  line-height: 0.9;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  margin: 0;
+}
+.wordStatic {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 12vw, 8rem);
+  line-height: 0.9;
+  text-transform: uppercase;
+  margin: 0 0 0.5rem;
+}
+.note {
+  margin-top: 1.25rem;
+  font-family: var(--font-editorial);
+  font-size: var(--fs-body-l);
+  color: color-mix(in srgb, var(--ivory) 76%, transparent);
+  max-width: 30ch;
+}
+
+.progress {
+  position: absolute;
+  left: var(--page-margin);
+  right: var(--page-margin);
+  bottom: clamp(2rem, 6vh, 3.5rem);
+  height: 1px;
+  background: color-mix(in srgb, var(--ivory) 18%, transparent);
+}
+.progressBar {
+  display: block;
+  height: 100%;
+  width: 100%;
+  transform-origin: left;
+  transform: scaleX(0);
+  background: var(--champagne);
+}
+
+/* reduced-motion fallback */
+.fallback {
+  background: var(--ink);
+  color: var(--ivory);
+  padding-block: var(--space-section);
+}
+.fallbackItem {
+  margin-top: clamp(2rem, 6vw, 4rem);
+}
+.fallbackMedia {
+  position: relative;
+  aspect-ratio: 16 / 10;
+}
+.fallbackBody {
+  padding-top: 1.5rem;
+}

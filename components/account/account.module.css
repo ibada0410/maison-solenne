@@ -1,0 +1,89 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2.5rem, 8vw, 6rem);
+  padding-bottom: var(--space-section);
+  align-items: start;
+}
+.aside {
+  font-family: var(--font-editorial);
+}
+.aside p {
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 1.25rem;
+  max-width: 36ch;
+}
+.contact {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--hairline);
+  font-family: var(--font-sans);
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.9;
+}
+.contact strong {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.field input,
+.field textarea {
+  border: 0;
+  border-bottom: 1px solid var(--stone-2);
+  background: transparent;
+  padding: 0.6rem 0;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color var(--dur-fast) var(--ease-lux);
+}
+.field input:focus,
+.field textarea:focus {
+  border-bottom-color: var(--ink);
+}
+.field textarea {
+  resize: vertical;
+}
+.submit {
+  margin-top: 0.5rem;
+  align-self: flex-start;
+  padding: 1rem 2rem;
+  background: var(--ink);
+  color: var(--ivory);
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transition: background-color var(--dur-fast) var(--ease-lux);
+}
+.submit:hover {
+  background: var(--ink-2);
+}
+.sent {
+  font-family: var(--font-editorial);
+}
+.sent p:first-child {
+  font-size: var(--fs-display-s);
+  margin-bottom: 1rem;
+}
+.sent p {
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 44ch;
+}
+
+@media (max-width: 820px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,94 @@
+.philosophy {
+  padding-block: clamp(2rem, 6vw, 4rem) var(--space-section);
+}
+.statement {
+  font-family: var(--font-display);
+  font-size: var(--fs-display-m);
+  line-height: 1.25;
+  max-width: 24ch;
+}
+.columns {
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(1.5rem, 4vw, 3rem);
+  max-width: 60rem;
+}
+.columns p {
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.craft {
+  background: var(--ink);
+  color: var(--ivory);
+  padding-block: var(--space-section);
+}
+.craftHead {
+  font-family: var(--font-display);
+  font-size: var(--fs-display-l);
+  margin: 1.5rem 0 1rem;
+}
+.craftLead {
+  font-family: var(--font-editorial);
+  font-size: var(--fs-body-l);
+  color: color-mix(in srgb, var(--ivory) 78%, transparent);
+  max-width: 40ch;
+  margin-bottom: clamp(2.5rem, 6vw, 4rem);
+}
+.craftGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: clamp(1rem, 3vw, 2rem);
+}
+.craftFrame {
+  position: relative;
+  aspect-ratio: 1 / 1;
+}
+.craftFrame:nth-child(1),
+.craftFrame:nth-child(4) {
+  aspect-ratio: 4 / 5;
+}
+.craftItem {
+  margin-top: 1rem;
+}
+.craftWord {
+  font-family: var(--font-display);
+  font-size: var(--fs-display-s);
+}
+.craftNote {
+  font-size: 0.9rem;
+  color: color-mix(in srgb, var(--ivory) 68%, transparent);
+  margin-top: 0.3rem;
+}
+
+.place {
+  padding-block: var(--space-section);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+}
+.placeMedia {
+  position: relative;
+  aspect-ratio: 5 / 4;
+}
+.placeHead {
+  font-family: var(--font-display);
+  font-size: var(--fs-display-m);
+  margin: 1.25rem 0 1rem;
+}
+.placeCopy {
+  color: var(--muted);
+  line-height: 1.8;
+  max-width: 40ch;
+  margin-bottom: 1.75rem;
+}
+
+@media (max-width: 820px) {
+  .columns,
+  .craftGrid,
+  .place {
+    grid-template-columns: 1fr;
+  }
+}

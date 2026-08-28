@@ -1,0 +1,22 @@
+.mark {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  color: var(--muted);
+}
+.mark[data-variant="dark"] {
+  color: var(--muted-ink);
+}
+.rule {
+  width: clamp(2rem, 6vw, 4.5rem);
+  height: 1px;
+  background: currentColor;
+  opacity: 0.4;
+}
+.label {
+  font-family: var(--font-sans);
+  font-size: var(--fs-eyebrow);
+  font-weight: 500;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+}

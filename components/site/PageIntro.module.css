@@ -1,0 +1,23 @@
+.intro {
+  padding-bottom: clamp(2.5rem, 6vw, 4.5rem);
+}
+.intro[data-align="center"] {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.title {
+  font-size: var(--fs-display-xl);
+  margin: 1.5rem 0 1.25rem;
+  max-width: 18ch;
+}
+.intro[data-align="center"] .title {
+  max-width: 22ch;
+}
+.lead {
+  font-family: var(--font-editorial);
+  font-size: var(--fs-body-l);
+  color: var(--muted);
+  max-width: 46ch;
+}

@@ -1,0 +1,30 @@
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  font-family: var(--font-sans);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+.ink {
+  color: var(--ink);
+}
+.ivory {
+  color: var(--ivory);
+}
+.champagne {
+  color: var(--champagne-deep);
+}
+.rule {
+  display: block;
+  width: 3rem;
+  height: 1px;
+  background: currentColor;
+  transition: width var(--dur-base) var(--ease-lux);
+}
+.link:hover .rule,
+.link:focus-visible .rule {
+  width: 5rem;
+}

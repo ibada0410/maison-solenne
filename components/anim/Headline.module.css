@@ -1,0 +1,35 @@
+.headline {
+  display: block;
+  /* stacked display lines need more air than a single heading */
+  line-height: 1.06;
+}
+
+.mask {
+  display: block;
+  overflow: hidden;
+  /* breathing room so descenders and accents aren't clipped by the mask */
+  padding-block: 0.14em;
+  margin-block: -0.14em;
+}
+
+.line {
+  display: block;
+  transform: translateY(110%);
+  transition: transform var(--dur-base) var(--ease-lux);
+  will-change: transform;
+}
+
+.headline[data-in] .line {
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .line {
+    transform: none;
+  }
+}
+@media (scripting: none) {
+  .line {
+    transform: none;
+  }
+}

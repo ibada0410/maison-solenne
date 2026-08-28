@@ -1,0 +1,24 @@
+.mark {
+  display: inline-block;
+  color: color-mix(in srgb, var(--ink) 55%, transparent);
+  /* struck: a bright edge above, a dark seat below */
+  filter:
+    drop-shadow(0 0.5px 0 rgba(255, 255, 255, 0.6))
+    drop-shadow(0 -0.5px 0 rgba(11, 11, 10, 0.18));
+  overflow: visible;
+}
+
+.mark.dark {
+  color: color-mix(in srgb, var(--ivory) 46%, transparent);
+  filter:
+    drop-shadow(0 0.5px 0 rgba(0, 0, 0, 0.55))
+    drop-shadow(0 -0.5px 0 rgba(255, 255, 255, 0.14));
+}
+
+.glyph {
+  fill: currentColor;
+  stroke: none;
+  font-family: var(--font-display), Georgia, serif;
+  text-anchor: middle;
+  dominant-baseline: central;
+}

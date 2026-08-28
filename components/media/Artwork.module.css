@@ -1,0 +1,36 @@
+.wrap {
+  position: absolute;
+  inset: 0;
+  display: block;
+  overflow: hidden;
+  background: var(--ink-2);
+}
+.wrap[data-tone="light"] {
+  background: var(--stone);
+}
+
+.img {
+  object-fit: cover;
+  object-position: center;
+}
+
+.brief {
+  position: absolute;
+  left: 0.9rem;
+  bottom: 0.8rem;
+  max-width: 18rem;
+  font-family: var(--font-sans);
+  font-size: 0.62rem;
+  line-height: 1.4;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: color-mix(in srgb, currentColor 60%, transparent);
+  mix-blend-mode: difference;
+  pointer-events: none;
+}
+.wrap[data-tone="dark"] .brief {
+  color: rgba(244, 241, 234, 0.5);
+}
+.wrap[data-tone="light"] .brief {
+  color: rgba(11, 11, 10, 0.42);
+}

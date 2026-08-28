@@ -1,0 +1,152 @@
+.rail {
+  background: var(--ivory);
+  color: var(--ink);
+  padding-block: var(--space-section);
+  overflow: clip;
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: var(--fs-display-l);
+  margin: 1.4rem 0 clamp(2rem, 5vw, 3.5rem);
+}
+
+.viewport {
+  overflow: hidden;
+}
+.viewport[data-native] {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x proximity;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.viewport[data-native]::-webkit-scrollbar {
+  display: none;
+}
+
+.track {
+  display: flex;
+  align-items: flex-start;
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  padding-inline: var(--page-margin);
+  width: max-content;
+}
+
+.card {
+  flex: 0 0 auto;
+  width: min(78vw, 30rem);
+  scroll-snap-align: start;
+}
+
+.cardMedia {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--stone);
+}
+.cardMediaInner,
+.cardMediaAlt {
+  position: absolute;
+  inset: 0;
+  transition:
+    opacity var(--dur-slow) var(--ease-lux),
+    transform 1.6s var(--ease-lux);
+}
+.cardMediaInner {
+  transform: scale(1);
+}
+.cardMediaAlt {
+  opacity: 0;
+}
+.card:hover .cardMediaInner {
+  transform: scale(1.05);
+  opacity: 0;
+}
+.card:hover .cardMediaAlt {
+  opacity: 1;
+  transform: scale(1.03);
+}
+
+.cardBody {
+  padding-top: 1.1rem;
+}
+.cardTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 1rem;
+}
+.cardName {
+  font-family: var(--font-editorial);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+.cardPrice {
+  font-size: 0.9rem;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.cardMeta {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+.cardCue {
+  margin-top: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.68rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink);
+  opacity: 0;
+  transform: translateY(4px);
+  transition:
+    opacity var(--dur-base) var(--ease-lux),
+    transform var(--dur-base) var(--ease-lux);
+}
+.cardCueRule {
+  width: 2rem;
+  height: 1px;
+  background: currentColor;
+}
+.card:hover .cardCue,
+.card:focus-visible .cardCue {
+  opacity: 1;
+  transform: none;
+}
+
+.railEnd {
+  flex: 0 0 auto;
+  align-self: center;
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding-inline: clamp(1rem, 4vw, 3rem);
+  font-size: 0.78rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+.railEndRule {
+  width: 3rem;
+  height: 1px;
+  background: currentColor;
+  transition: width var(--dur-base) var(--ease-lux);
+}
+.railEnd:hover .railEndRule {
+  width: 5rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cardMediaInner,
+  .cardMediaAlt,
+  .cardCue {
+    transition: none;
+  }
+}
