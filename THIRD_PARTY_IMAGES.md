@@ -1,38 +1,39 @@
 # Imagery
 
-**Status: no third-party images are in this repository yet.**
+The site currently ships with **interim photography from Unsplash**, downloaded
+into `public/img/` and mapped to slots in `content/generated-images.json`.
 
-Every image slot currently renders a generated, struck placeholder (see
-`components/media/PlaceholderArt.tsx`). Nothing here is copied stock photography.
+## Licence
 
-## Slots
+All files under `public/img/` are from [Unsplash](https://unsplash.com). The
+[Unsplash Licence](https://unsplash.com/license) grants free use for commercial
+and non-commercial projects, with no permission or attribution required
+(attribution is appreciated).
 
-`content/images.ts` is the single manifest. Each entry has an `alt` (assistive
-text) and a `note` (the art direction / shoot brief for that exact frame). Run
-this to see how many slots still need a real photograph:
+Per-slot source links are in **`content/image-credits.json`** — each value is the
+Unsplash photo page (`https://unsplash.com/photos/<id>`) where the photographer
+is credited. Add visible credits to the site if you wish; none are required.
 
+These are a placeholder-quality stand-in chosen fast from search results — the
+backgrounds and lighting are not perfectly consistent. Replace them with a real,
+art-directed shoot before launch. Each slot's intended shot is described in the
+`note` field of `content/images.ts`.
+
+## Re-running / changing
+
+```bash
+node scripts/fetch-stock.mjs            # fetch any missing files
+node scripts/fetch-stock.mjs --force    # re-fetch everything
 ```
-node -e "import('./content/images.ts').then(m => console.log(m.pendingImageCount(), 'slots pending'))"
-```
 
-(or just read the manifest — every `src: null` is pending.)
+Edit the `PICKS` array in `scripts/fetch-stock.mjs` to swap an image (change the
+Unsplash id), delete the stale file in `public/img/`, and re-run.
 
-## Filling the slots
+To drop in your own files instead: put them in `public/img/` and either set
+`src` on the slot in `content/images.ts` or add `"<slot>": "/img/<file>"` to
+`content/generated-images.json`.
 
-1. **A real shoot** — shoot to the `note` on each slot, export to
-   `public/img/<name>.avif` (or `.webp`/`.jpg`), then set `src` in
-   `content/images.ts`, or add `"<slot>": "/img/<name>.avif"` to
-   `content/generated-images.json`.
+## AI generation (alternative)
 
-2. **AI generation** — `GEMINI_API_KEY=xxx npm run gen:images`. Prompts live in
-   `scripts/image-prompts.json`; the script writes files to `public/img/` and
-   records the mapping in `content/generated-images.json`. Add product-detail
-   slots to the prompts file as needed.
-
-3. **Licensed stock, as an interim** — if you place any third-party image in
-   `public/img/`, record it in the table below with source, licence, and
-   attribution before shipping.
-
-| File | Source | Licence | Attribution | Notes |
-| ---- | ------ | ------- | ----------- | ----- |
-| _(none yet)_ | | | | |
+`GEMINI_API_KEY=xxx npm run gen:images` — prompts in `scripts/image-prompts.json`,
+writes to the same `content/generated-images.json`.

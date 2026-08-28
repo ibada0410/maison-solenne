@@ -1,6 +1,6 @@
 import type { ImageSlot } from "./types";
 import { products } from "./products";
-import { collectionName } from "./collections";
+import { collections, collectionName } from "./collections";
 import generated from "./generated-images.json";
 
 /**
@@ -143,6 +143,21 @@ const COLLECTION_NOTE: Record<string, string> = {
   solstice: "platinum and graduated diamonds, museum lighting, deep black ground",
 };
 
+function collectionSlots(): Record<string, ImageSlot> {
+  const out: Record<string, ImageSlot> = {};
+  for (const c of collections) {
+    out[c.heroSlot] = {
+      src: null,
+      alt: `${c.name} — ${c.tagline}`,
+      note: `${c.name} collection hero. ${c.description} ${
+        COLLECTION_NOTE[c.slug] ?? ""
+      }. ${HOUSE_LOOK}`,
+      aspect: "wide",
+    };
+  }
+  return out;
+}
+
 function productSlots(): Record<string, ImageSlot> {
   const out: Record<string, ImageSlot> = {};
   for (const p of products) {
@@ -167,21 +182,24 @@ function productSlots(): Record<string, ImageSlot> {
 }
 
 const BASE_IMAGES: Record<string, ImageSlot> = {
+  ...collectionSlots(),
   ...productSlots(),
   ...EDITORIAL_IMAGES,
 };
 
 /**
- * `npm run gen:images` (or a real photo shoot) fills content/generated-images.json
- * with `{ "<slot>": "/img/<file>.png" }`. Those paths win over the placeholders.
+ * `npm run gen:images` / `node scripts/fetch-stock.mjs` (or a real photo shoot)
+ * fill content/generated-images.json with `{ "<slot>": "/img/<file>" }`. Those
+ * paths win over the placeholders. Any override key not already in the manifest
+ * is still honoured (with a generic entry) so the JSON alone can add imagery.
  */
 const overrides = generated as Record<string, string>;
-export const IMAGES: Record<string, ImageSlot> = Object.fromEntries(
-  Object.entries(BASE_IMAGES).map(([slot, entry]) => [
-    slot,
-    overrides[slot] ? { ...entry, src: overrides[slot] } : entry,
-  ]),
-);
+export const IMAGES: Record<string, ImageSlot> = { ...BASE_IMAGES };
+for (const [slot, src] of Object.entries(overrides)) {
+  IMAGES[slot] = IMAGES[slot]
+    ? { ...IMAGES[slot], src }
+    : { src, alt: "Maison Solenne", note: `Added via override: ${slot}`, aspect: "landscape" };
+}
 
 const FALLBACK: ImageSlot = {
   src: null,
