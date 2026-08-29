@@ -13,25 +13,25 @@ import styles from "./CollectionShowcase.module.css";
 
 export function CollectionShowcase({ collections }: { collections: Collection[] }) {
   const SHOW = collections.slice(0, 3); // Aurelia, Tessera, Nocturne
+  const showCount = SHOW.length;
   const reduced = usePrefersReducedMotion();
   const root = useRef<HTMLElement>(null);
   const [active, setActive] = useState(0);
 
   useEffect(() => {
-    if (reduced || !root.current) return;
+    if (reduced || !root.current || showCount === 0) return;
     const ctx = gsap.context(() => {
       ScrollTrigger.create({
         trigger: root.current,
         start: "top top",
         end: "bottom bottom",
         onUpdate: (self) => {
-          const idx = Math.min(SHOW.length - 1, Math.floor(self.progress * SHOW.length));
-          setActive(idx);
+          setActive(Math.min(showCount - 1, Math.floor(self.progress * showCount)));
         },
       });
     }, root);
     return () => ctx.revert();
-  }, [reduced]);
+  }, [reduced, showCount]);
 
   if (reduced) {
     return (

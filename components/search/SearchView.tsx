@@ -31,7 +31,7 @@ export function SearchView({
         .toLowerCase()
         .includes(term),
     );
-  }, [term, products]);
+  }, [term, products, collectionNames]);
 
   const matchedJournal = useMemo(() => {
     if (!term) return [];
