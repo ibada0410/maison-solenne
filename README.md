@@ -17,11 +17,28 @@ npm run lint       # eslint
 
 Node 22+ (`.nvmrc`).
 
+## Admin panel
+
+`/admin` is a password-gated CMS for everything on the site — products,
+collections, journal, site text & navigation, imagery, and an inbox for the
+site's forms. It stores data in **Supabase** (Postgres + Storage).
+
+- **No setup needed to run:** without Supabase env vars the storefront serves
+  the content in `content/seed/*.json` and `/admin` is read-only.
+- **To enable editing:** follow **[`SUPABASE_SETUP.md`](./SUPABASE_SETUP.md)** —
+  create a free project, run `supabase/schema.sql`, set four env vars
+  (`NEXT_PUBLIC_SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `ADMIN_PASSWORD`,
+  `ADMIN_SESSION_SECRET` — see `.env.example`).
+- Edits are live on the next page load: `app/(store)/layout.tsx` sets
+  `dynamic = "force-dynamic"` and every page reads through `lib/data/`.
+  `proxy.ts` gates `/admin` and `/api/admin`.
+
 ## What the brand is
 
-Everything that names the house is in **`content/site.ts`** and the palette
-tokens in **`app/globals.css`** (`:root`). Change those two files to rename or
-re-skin — nothing else hard-codes "Solenne" or the colours.
+The house name, tagline, nav and footer are editable in **`/admin` → Site &
+navigation** (stored in Supabase). The committed defaults live in
+**`content/site.ts`** → frozen into `content/seed/site.json`. Palette tokens are
+in **`app/globals.css`** (`:root`) — still code.
 
 - **Type** — Bodoni Moda (display), Fraunces (editorial serif), Hanken Grotesk
   (UI). Self-hosted via `next/font`, configured in `app/fonts.ts`.
@@ -39,20 +56,28 @@ re-skin — nothing else hard-codes "Solenne" or the colours.
 ## Structure
 
 ```
-app/                 routes (App Router). template.tsx = page cross-fade.
+app/
+  (store)/           the storefront (own layout: chrome + force-dynamic)
+  admin/             the CMS — (panel)/ pages + login; own layout/CSS
+  api/admin/         CRUD route handlers (zod-validated, service-role writes)
+  api/contact/       public: site forms → messages table
   globals.css        design tokens + base + utilities
+proxy.ts             gates /admin and /api/admin (Next 16 middleware)
 components/
-  home/              the 10 homepage sections
-  site/              Header, Footer, MobileMenu, PageIntro
-  product/           ProductCard, Catalogue (PLP filters), AddToBag
-  cart/              CartDrawer, BagView
-  media/             Artwork (the one image primitive) + PlaceholderArt
-  anim/              Reveal, Headline (line-mask)
-  ui/                AssayMark, Magnetic, ArrowLink, SectionMark
-content/             products, collections, journal, site, images (manifest)
-lib/                 cart (zustand), gsap, motion, utils, scroll-lock
-hooks/               useInView, useMediaQuery, usePrefersReducedMotion
-scripts/             generate-images.mjs + image-prompts.json
+  home/ site/ product/ cart/ media/ anim/ ui/   storefront components
+  admin/             ProductForm, CollectionForm, JournalForm, SiteForm,
+                     MediaLibrary, MessagesInbox, shared ui.tsx
+content/
+  types.ts           shared types (the anchor)
+  *.ts               editable seed source
+  seed/*.json        frozen baseline (fallback + first-boot insert)
+lib/
+  data/              async accessors + writers (Supabase + seed fallback)
+  images/            client-safe manifest resolver + context
+  auth.ts            signed session cookie   schemas.ts   api.ts
+  cart gsap motion utils scroll-lock
+scripts/             export-seed.ts, fetch-stock.mjs, generate-images.mjs
+supabase/schema.sql  run once in the Supabase SQL editor
 ```
 
 ## Images

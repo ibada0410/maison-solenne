@@ -47,11 +47,10 @@ export async function POST(req: Request) {
   }
 
   return run(async () => {
-    const { kind, company: _drop, ...payload } = parsed.data;
-    await createMessage(
-      kind,
-      Object.fromEntries(Object.entries(payload).filter(([, v]) => v)) as Record<string, string>,
-    );
+    const payload = Object.fromEntries(
+      Object.entries(parsed.data).filter(([k, v]) => k !== "kind" && k !== "company" && v),
+    ) as Record<string, string>;
+    await createMessage(parsed.data.kind, payload);
     return jsonOk({ stored: true });
   });
 }

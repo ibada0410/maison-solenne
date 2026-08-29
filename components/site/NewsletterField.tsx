@@ -11,17 +11,26 @@ export function NewsletterField() {
   const [value, setValue] = useState("");
   const [done, setDone] = useState(false);
 
+  async function submit(e: React.FormEvent) {
+    e.preventDefault();
+    if (!value.trim()) return;
+    const email = value.trim();
+    setDone(true);
+    setValue("");
+    window.setTimeout(() => setDone(false), 6000);
+    try {
+      await fetch("/api/contact", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({ kind: "newsletter", email }),
+      });
+    } catch {
+      /* the acknowledgement already showed; a dropped signup is not worth alarming over */
+    }
+  }
+
   return (
-    <form
-      className={styles.news}
-      onSubmit={(e) => {
-        e.preventDefault();
-        if (!value.trim()) return;
-        setDone(true);
-        setValue("");
-        window.setTimeout(() => setDone(false), 6000);
-      }}
-    >
+    <form className={styles.news} onSubmit={submit}>
       <label htmlFor="news-email" className="u-eyebrow">
         Correspondence
       </label>

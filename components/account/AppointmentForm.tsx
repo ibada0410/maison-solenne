@@ -4,11 +4,43 @@ import { useState } from "react";
 import styles from "./account.module.css";
 
 /**
- * Front-of-house only. Nothing is transmitted or stored — on submit it
- * acknowledges in the house voice. A real booking backend slots in here later.
+ * Posts to /api/contact, which files the request in the admin Messages inbox
+ * (when Supabase is connected) and always acknowledges in the house voice.
  */
 export function AppointmentForm() {
   const [sent, setSent] = useState(false);
+  const [busy, setBusy] = useState(false);
+  const [error, setError] = useState("");
+
+  async function submit(e: React.FormEvent<HTMLFormElement>) {
+    e.preventDefault();
+    setBusy(true);
+    setError("");
+    const fd = new FormData(e.currentTarget);
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "content-type": "application/json" },
+        body: JSON.stringify({
+          kind: "appointment",
+          name: String(fd.get("name") ?? ""),
+          email: String(fd.get("email") ?? ""),
+          intent: String(fd.get("when") ?? ""),
+          message: String(fd.get("note") ?? ""),
+          company: String(fd.get("company") ?? ""),
+        }),
+      });
+      if (!res.ok) {
+        const b = await res.json().catch(() => ({}));
+        throw new Error(b.error ?? "Something went wrong.");
+      }
+      setSent(true);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : "Something went wrong.");
+    } finally {
+      setBusy(false);
+    }
+  }
 
   if (sent) {
     return (
@@ -23,13 +55,15 @@ export function AppointmentForm() {
   }
 
   return (
-    <form
-      className={styles.form}
-      onSubmit={(e) => {
-        e.preventDefault();
-        setSent(true);
-      }}
-    >
+    <form className={styles.form} onSubmit={submit}>
+      <input
+        type="text"
+        name="company"
+        tabIndex={-1}
+        autoComplete="off"
+        aria-hidden
+        style={{ position: "absolute", left: "-9999px", width: 1, height: 1 }}
+      />
       <div className={styles.field}>
         <label htmlFor="ap-name" className="u-eyebrow">
           Name
@@ -54,9 +88,14 @@ export function AppointmentForm() {
         </label>
         <textarea id="ap-note" name="note" rows={4} />
       </div>
-      <button type="submit" className={styles.submit} data-cursor>
-        Request an appointment
+      <button type="submit" className={styles.submit} data-cursor disabled={busy}>
+        {busy ? "Sending…" : "Request an appointment"}
       </button>
+      {error && (
+        <p role="alert" style={{ marginTop: "1rem", color: "#9a2c2c", fontSize: "0.85rem" }}>
+          {error}
+        </p>
+      )}
     </form>
   );
 }
