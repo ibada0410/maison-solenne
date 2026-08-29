@@ -12,5 +12,6 @@ export * from "./journal";
 export * from "./site";
 export * from "./images";
 export * from "./messages";
+export * from "./storage";
 export { isSupabaseConfigured, isAdminConfigured } from "./config";
 export { NotConfiguredError, isNotConfigured } from "./errors";

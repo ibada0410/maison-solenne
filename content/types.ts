@@ -13,12 +13,9 @@ export type ImageSlot = {
   license?: string;
 };
 
-export type CollectionSlug =
-  | "aurelia"
-  | "tessera"
-  | "nocturne"
-  | "ligne"
-  | "solstice";
+/** Collections are user-editable in the admin panel, so this is an open string.
+ *  The baseline set is aurelia / tessera / nocturne / ligne / solstice. */
+export type CollectionSlug = string;
 
 export type Collection = {
   slug: CollectionSlug;
