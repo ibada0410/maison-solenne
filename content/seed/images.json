@@ -1,0 +1,410 @@
+{
+  "collection.aurelia.hero": {
+    "src": "/img/collection-aurelia.jpg",
+    "alt": "Aurelia — Light, given form.",
+    "note": "Aurelia collection hero. The line the house is known for. Brilliant diamonds held close to warm gold, cut so the stone does the talking and the setting nearly disappears. Designed with intention. Made to be remembered. warm yellow/white gold, brilliant diamonds, warm ivory ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "collection.tessera.hero": {
+    "src": "/img/collection-tessera.jpg",
+    "alt": "Tessera — Built, link by link.",
+    "note": "Tessera collection hero. Gold worked into geometry — flat links, sharp returns, a weight that sits like a small building on the wrist. Tessera is jewelry you can feel thinking. heavy flat-link gold, hard edges, single architectural shadow, grey ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "collection.nocturne.hero": {
+    "src": "/img/collection-nocturne.jpg",
+    "alt": "Nocturne — For the second half of the evening.",
+    "note": "Nocturne collection hero. Black rhodium over gold, onyx, grey spinel, a single deep sapphire. Nocturne absorbs light rather than throwing it, and reads as a whisper across a room. black rhodium and dark stones on near-black, one low light. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "collection.ligne.hero": {
+    "src": "/img/collection-ligne.jpg",
+    "alt": "Ligne — The pieces you forget you're wearing.",
+    "note": "Ligne collection hero. Fine chains, small studs, a band that stacks. Ligne is the quiet baseline of a collection — the jewelry that goes on in the dark and comes off for nothing. fine, light, minimal, warm ivory ground, lots of air. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "collection.solstice.hero": {
+    "src": "/img/collection-solstice.jpg",
+    "alt": "Solstice — Made once, for one wrist.",
+    "note": "Solstice collection hero. The high jewelry of the house. Each Solstice piece is drawn, argued over, and set by a single pair of hands, then never made again. Shown by appointment. platinum and graduated diamonds, museum lighting, deep black ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "product.aurelia-solitaire.1": {
+    "src": "/img/p-aurelia-solitaire.jpg",
+    "alt": "Aurelia Solitaire — 18k yellow gold, 1.20ct natural brilliant diamond.",
+    "note": "Aurelia Solitaire lead image. Single piece, centred, three-quarter view, warm yellow/white gold, brilliant diamonds, warm ivory ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.aurelia-solitaire.2": {
+    "src": "/img/p-aurelia-solitaire-2.jpg",
+    "alt": "Aurelia Solitaire, detail 2.",
+    "note": "Aurelia Solitaire detail 2. Alternate angle / on the body. warm yellow/white gold, brilliant diamonds, warm ivory ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.aurelia-solitaire.3": {
+    "src": null,
+    "alt": "Aurelia Solitaire, detail 3.",
+    "note": "Aurelia Solitaire detail 3. Macro of the setting or clasp. warm yellow/white gold, brilliant diamonds, warm ivory ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.aurelia-solitaire.4": {
+    "src": null,
+    "alt": "Aurelia Solitaire, detail 4.",
+    "note": "Aurelia Solitaire detail 4. Macro of the setting or clasp. warm yellow/white gold, brilliant diamonds, warm ivory ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.aurelia-eternity-band.1": {
+    "src": "/img/p-aurelia-band.jpg",
+    "alt": "Aurelia Eternity Band — 18k white gold, 1.05ct natural diamonds, full pavé.",
+    "note": "Aurelia Eternity Band lead image. Single piece, centred, three-quarter view, warm yellow/white gold, brilliant diamonds, warm ivory ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.aurelia-eternity-band.2": {
+    "src": null,
+    "alt": "Aurelia Eternity Band, detail 2.",
+    "note": "Aurelia Eternity Band detail 2. Alternate angle / on the body. warm yellow/white gold, brilliant diamonds, warm ivory ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.aurelia-eternity-band.3": {
+    "src": null,
+    "alt": "Aurelia Eternity Band, detail 3.",
+    "note": "Aurelia Eternity Band detail 3. Macro of the setting or clasp. warm yellow/white gold, brilliant diamonds, warm ivory ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.aurelia-pendant.1": {
+    "src": "/img/p-aurelia-pendant.jpg",
+    "alt": "Aurelia Pendant — 18k yellow gold, 0.40ct natural brilliant diamond.",
+    "note": "Aurelia Pendant lead image. Single piece, centred, three-quarter view, warm yellow/white gold, brilliant diamonds, warm ivory ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.aurelia-pendant.2": {
+    "src": null,
+    "alt": "Aurelia Pendant, detail 2.",
+    "note": "Aurelia Pendant detail 2. Alternate angle / on the body. warm yellow/white gold, brilliant diamonds, warm ivory ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.aurelia-pendant.3": {
+    "src": null,
+    "alt": "Aurelia Pendant, detail 3.",
+    "note": "Aurelia Pendant detail 3. Macro of the setting or clasp. warm yellow/white gold, brilliant diamonds, warm ivory ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.aurelia-studs.1": {
+    "src": "/img/p-aurelia-studs.jpg",
+    "alt": "Aurelia Studs — 18k white gold, 0.60ct total, natural brilliant diamonds.",
+    "note": "Aurelia Studs lead image. Single piece, centred, three-quarter view, warm yellow/white gold, brilliant diamonds, warm ivory ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.aurelia-studs.2": {
+    "src": null,
+    "alt": "Aurelia Studs, detail 2.",
+    "note": "Aurelia Studs detail 2. Alternate angle / on the body. warm yellow/white gold, brilliant diamonds, warm ivory ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.tessera-cuff.1": {
+    "src": "/img/p-tessera-cuff.jpg",
+    "alt": "Tessera Cuff — 18k yellow gold.",
+    "note": "Tessera Cuff lead image. Single piece, centred, three-quarter view, heavy flat-link gold, hard edges, single architectural shadow, grey ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.tessera-cuff.2": {
+    "src": "/img/p-tessera-cuff-2.jpg",
+    "alt": "Tessera Cuff, detail 2.",
+    "note": "Tessera Cuff detail 2. Alternate angle / on the body. heavy flat-link gold, hard edges, single architectural shadow, grey ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.tessera-cuff.3": {
+    "src": null,
+    "alt": "Tessera Cuff, detail 3.",
+    "note": "Tessera Cuff detail 3. Macro of the setting or clasp. heavy flat-link gold, hard edges, single architectural shadow, grey ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.tessera-cuff.4": {
+    "src": null,
+    "alt": "Tessera Cuff, detail 4.",
+    "note": "Tessera Cuff detail 4. Macro of the setting or clasp. heavy flat-link gold, hard edges, single architectural shadow, grey ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.tessera-collar.1": {
+    "src": "/img/p-tessera-collar.jpg",
+    "alt": "Tessera Collar — 18k yellow gold.",
+    "note": "Tessera Collar lead image. Single piece, centred, three-quarter view, heavy flat-link gold, hard edges, single architectural shadow, grey ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.tessera-collar.2": {
+    "src": null,
+    "alt": "Tessera Collar, detail 2.",
+    "note": "Tessera Collar detail 2. Alternate angle / on the body. heavy flat-link gold, hard edges, single architectural shadow, grey ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.tessera-collar.3": {
+    "src": null,
+    "alt": "Tessera Collar, detail 3.",
+    "note": "Tessera Collar detail 3. Macro of the setting or clasp. heavy flat-link gold, hard edges, single architectural shadow, grey ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.tessera-signet.1": {
+    "src": "/img/p-tessera-signet.jpg",
+    "alt": "Tessera Signet — 18k yellow gold.",
+    "note": "Tessera Signet lead image. Single piece, centred, three-quarter view, heavy flat-link gold, hard edges, single architectural shadow, grey ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.tessera-signet.2": {
+    "src": null,
+    "alt": "Tessera Signet, detail 2.",
+    "note": "Tessera Signet detail 2. Alternate angle / on the body. heavy flat-link gold, hard edges, single architectural shadow, grey ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.tessera-signet.3": {
+    "src": null,
+    "alt": "Tessera Signet, detail 3.",
+    "note": "Tessera Signet detail 3. Macro of the setting or clasp. heavy flat-link gold, hard edges, single architectural shadow, grey ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.tessera-drops.1": {
+    "src": "/img/p-tessera-drops.jpg",
+    "alt": "Tessera Drops — 18k yellow gold.",
+    "note": "Tessera Drops lead image. Single piece, centred, three-quarter view, heavy flat-link gold, hard edges, single architectural shadow, grey ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.tessera-drops.2": {
+    "src": null,
+    "alt": "Tessera Drops, detail 2.",
+    "note": "Tessera Drops detail 2. Alternate angle / on the body. heavy flat-link gold, hard edges, single architectural shadow, grey ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.tessera-drops.3": {
+    "src": null,
+    "alt": "Tessera Drops, detail 3.",
+    "note": "Tessera Drops detail 3. Macro of the setting or clasp. heavy flat-link gold, hard edges, single architectural shadow, grey ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.nocturne-drop-earrings.1": {
+    "src": "/img/p-nocturne-drops.jpg",
+    "alt": "Nocturne Drop Earrings — 18k gold, black rhodium, Grey spinel, 2.8ct total.",
+    "note": "Nocturne Drop Earrings lead image. Single piece, centred, three-quarter view, black rhodium and dark stones on near-black, one low light. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.nocturne-drop-earrings.2": {
+    "src": "/img/p-nocturne-drops-2.jpg",
+    "alt": "Nocturne Drop Earrings, detail 2.",
+    "note": "Nocturne Drop Earrings detail 2. Alternate angle / on the body. black rhodium and dark stones on near-black, one low light. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.nocturne-drop-earrings.3": {
+    "src": null,
+    "alt": "Nocturne Drop Earrings, detail 3.",
+    "note": "Nocturne Drop Earrings detail 3. Macro of the setting or clasp. black rhodium and dark stones on near-black, one low light. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.nocturne-line-bracelet.1": {
+    "src": "/img/p-nocturne-bracelet.jpg",
+    "alt": "Nocturne Line Bracelet — 18k gold, black rhodium, Deep blue sapphire, 1.9ct total.",
+    "note": "Nocturne Line Bracelet lead image. Single piece, centred, three-quarter view, black rhodium and dark stones on near-black, one low light. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.nocturne-line-bracelet.2": {
+    "src": null,
+    "alt": "Nocturne Line Bracelet, detail 2.",
+    "note": "Nocturne Line Bracelet detail 2. Alternate angle / on the body. black rhodium and dark stones on near-black, one low light. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.nocturne-line-bracelet.3": {
+    "src": null,
+    "alt": "Nocturne Line Bracelet, detail 3.",
+    "note": "Nocturne Line Bracelet detail 3. Macro of the setting or clasp. black rhodium and dark stones on near-black, one low light. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.nocturne-dome-ring.1": {
+    "src": "/img/p-nocturne-ring.jpg",
+    "alt": "Nocturne Dome Ring — 18k gold, black rhodium, Onyx, single cabochon.",
+    "note": "Nocturne Dome Ring lead image. Single piece, centred, three-quarter view, black rhodium and dark stones on near-black, one low light. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.nocturne-dome-ring.2": {
+    "src": null,
+    "alt": "Nocturne Dome Ring, detail 2.",
+    "note": "Nocturne Dome Ring detail 2. Alternate angle / on the body. black rhodium and dark stones on near-black, one low light. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.nocturne-dome-ring.3": {
+    "src": null,
+    "alt": "Nocturne Dome Ring, detail 3.",
+    "note": "Nocturne Dome Ring detail 3. Macro of the setting or clasp. black rhodium and dark stones on near-black, one low light. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.ligne-fine-chain.1": {
+    "src": "/img/p-ligne-chain.jpg",
+    "alt": "Ligne Fine Chain — 18k yellow gold.",
+    "note": "Ligne Fine Chain lead image. Single piece, centred, three-quarter view, fine, light, minimal, warm ivory ground, lots of air. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.ligne-fine-chain.2": {
+    "src": null,
+    "alt": "Ligne Fine Chain, detail 2.",
+    "note": "Ligne Fine Chain detail 2. Alternate angle / on the body. fine, light, minimal, warm ivory ground, lots of air. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.ligne-huggie.1": {
+    "src": "/img/p-ligne-huggie.jpg",
+    "alt": "Ligne Huggie — 18k yellow gold.",
+    "note": "Ligne Huggie lead image. Single piece, centred, three-quarter view, fine, light, minimal, warm ivory ground, lots of air. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.ligne-huggie.2": {
+    "src": null,
+    "alt": "Ligne Huggie, detail 2.",
+    "note": "Ligne Huggie detail 2. Alternate angle / on the body. fine, light, minimal, warm ivory ground, lots of air. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.ligne-stacking-band.1": {
+    "src": "/img/p-ligne-band.jpg",
+    "alt": "Ligne Stacking Band — 18k yellow gold.",
+    "note": "Ligne Stacking Band lead image. Single piece, centred, three-quarter view, fine, light, minimal, warm ivory ground, lots of air. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.ligne-stacking-band.2": {
+    "src": null,
+    "alt": "Ligne Stacking Band, detail 2.",
+    "note": "Ligne Stacking Band detail 2. Alternate angle / on the body. fine, light, minimal, warm ivory ground, lots of air. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.solstice-riviere.1": {
+    "src": "/img/p-solstice-riviere.jpg",
+    "alt": "Solstice Rivière — Platinum 950, Natural diamonds, 11.4ct total.",
+    "note": "Solstice Rivière lead image. Single piece, centred, three-quarter view, platinum and graduated diamonds, museum lighting, deep black ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "product.solstice-riviere.2": {
+    "src": "/img/p-solstice-riviere-2.jpg",
+    "alt": "Solstice Rivière, detail 2.",
+    "note": "Solstice Rivière detail 2. Alternate angle / on the body. platinum and graduated diamonds, museum lighting, deep black ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.solstice-riviere.3": {
+    "src": null,
+    "alt": "Solstice Rivière, detail 3.",
+    "note": "Solstice Rivière detail 3. Macro of the setting or clasp. platinum and graduated diamonds, museum lighting, deep black ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "product.solstice-riviere.4": {
+    "src": null,
+    "alt": "Solstice Rivière, detail 4.",
+    "note": "Solstice Rivière detail 4. Macro of the setting or clasp. platinum and graduated diamonds, museum lighting, deep black ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "square"
+  },
+  "hero.primary": {
+    "src": "/img/hero-primary.jpg",
+    "alt": "An 18k gold ring with a single brilliant diamond, half in shadow, lit from one side.",
+    "note": "Hero. The Aurelia Solitaire, macro, filling most of the frame, resting on stone. One hard light from the left rakes across the diamond. Lower third falls to black for the headline. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "hero.detail": {
+    "src": "/img/hero-detail.jpg",
+    "alt": "Extreme close-up of the same diamond, facets filling the frame.",
+    "note": "The zoom target for the hero-to-section transition. Same ring, pushed in until the table facet fills the frame. Must cut seamlessly from hero.primary. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "nav.feature": {
+    "src": "/img/nav-feature.jpg",
+    "alt": "The Aurelia Solitaire photographed from above on warm ivory.",
+    "note": "Menu panel feature. Aurelia Solitaire, top-down, generous negative space around it. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "nav.feature.alt": {
+    "src": "/img/nav-feature-alt.jpg",
+    "alt": "The Tessera Cuff standing on its edge, catching hard light.",
+    "note": "Menu panel feature. Tessera Cuff on edge, architectural, strong single shadow. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "signature.intro": {
+    "src": "/img/signature-intro.jpg",
+    "alt": "A hand wearing the Aurelia Solitaire, resting against dark fabric.",
+    "note": "Signature Collection intro. Editorial, not a product shot — a hand at rest, ring present but not centred, mood over detail. Asymmetric crop, room on the right for type. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "showcase.frame.1": {
+    "src": "/img/showcase-1.jpg",
+    "alt": "The Aurelia line laid out as a group on stone.",
+    "note": "Homepage collection showcase, frame 1 of 3 (crossfades). Aurelia grouping, warm gold, warm ivory ground. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "showcase.frame.2": {
+    "src": "/img/showcase-2.jpg",
+    "alt": "The Tessera cuff and collar together, hard-edged, on a grey surface.",
+    "note": "Showcase frame 2. Tessera grouping, cooler, architectural shadow. Must register with frame 1's composition so the crossfade lands. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "showcase.frame.3": {
+    "src": "/img/showcase-3.jpg",
+    "alt": "Nocturne pieces on black, barely lit.",
+    "note": "Showcase frame 3. Nocturne grouping on near-black, single low light. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "craft.gold": {
+    "src": "/img/craft-gold.jpg",
+    "alt": "Molten and worked gold, macro, glowing at the edges.",
+    "note": "Craft film, panel GOLD. Macro of raw or freshly poured gold, texture and heat. Fills frame. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "craft.stone": {
+    "src": "/img/craft-stone.jpg",
+    "alt": "A loose brilliant diamond held in setting tweezers under raking light.",
+    "note": "Craft film, panel STONE. Single stone, tweezers, north light, inclusions honestly visible. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "craft.craft": {
+    "src": "/img/craft-craft.jpg",
+    "alt": "A setter's hands filing a claw on a ring held in a pin vice.",
+    "note": "Craft film, panel CRAFT. Hands and tools, motion blur acceptable, bench in soft focus behind. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "craft.time": {
+    "src": "/img/craft-time.jpg",
+    "alt": "A finished ring set down on a worn leather bench skin.",
+    "note": "Craft film, panel TIME. The finished piece at rest on a well-used bench. Quiet, resolved. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "story.portrait": {
+    "src": "/img/story-portrait.jpg",
+    "alt": "A person seen from behind at a window, wearing the Tessera Collar.",
+    "note": "Brand story. Editorial portrait, natural light, jewelry incidental to the mood. Real, unposed. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "portrait"
+  },
+  "story.atelier": {
+    "src": "/img/story-atelier.jpg",
+    "alt": "The north-facing bench with tools laid out, no people.",
+    "note": "Brand story secondary. The empty atelier bench, documentary, honest clutter. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "landscape"
+  },
+  "campaign.spread": {
+    "src": "/img/campaign-spread.jpg",
+    "alt": "Full-bleed campaign image: two hands, several Solenne pieces stacked, against deep shadow.",
+    "note": "Editorial campaign spread — the fashion-magazine moment. Full bleed, dramatic, close. Reads as a campaign, not a catalogue. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "journal.crafted-in-light.hero": {
+    "src": "/img/journal-crafted.jpg",
+    "alt": "North light falling across a jeweler's bench.",
+    "note": "Journal hero. The bench, the light, a piece in progress. Documentary. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "journal.caring-for-gold.hero": {
+    "src": "/img/journal-caring.jpg",
+    "alt": "A gold band with a year of soft surface scratches, held to the light.",
+    "note": "Journal hero. Honest close-up of gently worn gold — patina, not damage. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "journal.on-grey-spinel.hero": {
+    "src": "/img/journal-spinel.jpg",
+    "alt": "Loose grey spinel on black, one stone catching colour.",
+    "note": "Journal hero. Grey spinel, metallic cast, one stone turned to the light. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  },
+  "journal.the-first-piece.hero": {
+    "src": "/img/journal-firstpiece.jpg",
+    "alt": "A ring box open on a table in a quiet room.",
+    "note": "Journal hero. An open box, domestic light, no hands. The moment before or after. Warm north light, near-black or warm-ivory ground, deep shadow, no props, shallow depth of field, gold reads warm not brassy, absolutely no visible brand marks.",
+    "aspect": "wide"
+  }
+}

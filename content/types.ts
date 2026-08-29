@@ -54,18 +54,80 @@ export type Product = {
   featured?: boolean;
 };
 
+export type JournalCategory = "Craft" | "The House" | "Stones" | "Portrait";
+
+export type JournalBlock =
+  | { type: "p"; text: string }
+  | { type: "quote"; text: string; who?: string }
+  | { type: "h"; text: string };
+
 export type JournalEntry = {
   slug: string;
   title: string;
   dek: string;
-  category: "Craft" | "The House" | "Stones" | "Portrait";
+  category: JournalCategory;
   date: string; // ISO
   readingMinutes: number;
   heroSlot: string;
-  /** Structured body: paragraphs and pull quotes. */
-  body: Array<
-    | { type: "p"; text: string }
-    | { type: "quote"; text: string; who?: string }
-    | { type: "h"; text: string }
-  >;
+  /** Structured body: paragraphs, headings and pull quotes. */
+  body: JournalBlock[];
 };
+
+/* ── Site settings ──────────────────────────────────────────────────────── */
+
+export type SiteMeta = {
+  name: string;
+  legalName: string;
+  wordmark: string;
+  tagline: string;
+  support: string;
+  description: string;
+  url: string;
+  locale: string;
+  founded: string;
+};
+
+export type NavChild = { label: string; href: string };
+
+export type NavPanel = {
+  intro: string;
+  columns: { heading: string; links: NavChild[] }[];
+  featureSlot: string;
+  featureLabel: string;
+  featureHref: string;
+};
+
+export type NavItem = {
+  label: string;
+  href: string;
+  panel?: NavPanel;
+};
+
+export type FooterColumn = { heading: string; links: NavChild[] };
+
+export type FooterConfig = {
+  note: string;
+  columns: FooterColumn[];
+  legal: NavChild[];
+  social: NavChild[];
+};
+
+export type SiteConfig = {
+  site: SiteMeta;
+  nav: NavItem[];
+  footer: FooterConfig;
+};
+
+/* ── Messages (admin inbox) ────────────────────────────────────────────── */
+
+export type MessageKind = "appointment" | "newsletter" | "contact";
+
+export type Message = {
+  id: string;
+  kind: MessageKind;
+  payload: Record<string, string>;
+  read: boolean;
+  createdAt: string;
+};
+
+export type ImageManifest = Record<string, ImageSlot>;
