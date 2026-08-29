@@ -2,8 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
-import { productBySlug } from "@/content/products";
-import { collectionName } from "@/content/collections";
+import type { Product } from "@/content/types";
 import { usePrefersReducedMotion } from "@/hooks/usePrefersReducedMotion";
 import { useMediaQuery } from "@/hooks/useMediaQuery";
 import { gsap } from "@/lib/gsap";
@@ -13,18 +12,26 @@ import { SectionMark } from "@/components/ui/SectionMark";
 import { Reveal } from "@/components/anim/Reveal";
 import styles from "./ProductRail.module.css";
 
-const RAIL = [
+const RAIL_SLUGS = [
   "aurelia-solitaire",
   "tessera-cuff",
   "nocturne-drop-earrings",
   "ligne-fine-chain",
   "aurelia-pendant",
   "tessera-collar",
-]
-  .map(productBySlug)
-  .filter((p): p is NonNullable<typeof p> => Boolean(p));
+];
 
-export function ProductRail() {
+export function ProductRail({
+  products,
+  collectionNames,
+}: {
+  products: Product[];
+  collectionNames: Record<string, string>;
+}) {
+  const bySlug = new Map(products.map((p) => [p.slug, p]));
+  const rail = RAIL_SLUGS.map((s) => bySlug.get(s)).filter((p): p is Product => Boolean(p));
+  const fallback = rail.length > 0 ? rail : products.slice(0, 6);
+
   const reduced = usePrefersReducedMotion();
   const finePointer = useMediaQuery("(pointer: fine)");
   const root = useRef<HTMLElement>(null);
@@ -69,7 +76,7 @@ export function ProductRail() {
 
       <div ref={viewport} className={styles.viewport} data-native={native || undefined}>
         <div ref={track} className={styles.track}>
-          {RAIL.map((p) => (
+          {fallback.map((p) => (
             <Link
               key={p.slug}
               href={`/products/${p.slug}`}
@@ -92,7 +99,7 @@ export function ProductRail() {
                   <span className={styles.cardPrice}>{formatPrice(p.price)}</span>
                 </div>
                 <p className={styles.cardMeta}>
-                  {collectionName(p.collection)} · {p.metal}
+                  {collectionNames[p.collection] ?? p.collection} · {p.metal}
                 </p>
                 <span className={styles.cardCue} aria-hidden>
                   View piece

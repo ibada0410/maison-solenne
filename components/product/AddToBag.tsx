@@ -2,11 +2,10 @@
 
 import { useState } from "react";
 import type { Product } from "@/content/types";
-import { collectionName } from "@/content/collections";
 import { useCart } from "@/lib/cart";
 import styles from "./pdp.module.css";
 
-export function AddToBag({ product: p }: { product: Product }) {
+export function AddToBag({ product: p, collectionLabel }: { product: Product; collectionLabel: string }) {
   const add = useCart((s) => s.add);
   const [size, setSize] = useState<string | undefined>(undefined);
   const [touched, setTouched] = useState(false);
@@ -23,7 +22,7 @@ export function AddToBag({ product: p }: { product: Product }) {
     add({
       slug: p.slug,
       name: p.name,
-      collection: collectionName(p.collection),
+      collection: collectionLabel,
       price: p.price,
       image: p.images[0],
       size,

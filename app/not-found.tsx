@@ -1,35 +1,30 @@
 import Link from "next/link";
-import { AssayMark } from "@/components/ui/AssayMark";
 
+/** Root 404 — shown only for paths outside the storefront (which has its own
+ *  styled not-found). Kept deliberately plain. */
 export default function NotFound() {
   return (
     <div
-      className="u-container u-page"
       style={{
-        minHeight: "70vh",
-        display: "flex",
-        flexDirection: "column",
-        justifyContent: "center",
-        gap: "1.25rem",
-        maxWidth: "36rem",
+        minHeight: "100vh",
+        display: "grid",
+        placeItems: "center",
+        fontFamily: "var(--font-sans, system-ui)",
+        background: "var(--ivory, #f4f1ea)",
+        color: "var(--ink, #0b0b0a)",
+        textAlign: "center",
+        padding: "2rem",
       }}
     >
-      <AssayMark size={22} letter="0" />
-      <h1 style={{ fontSize: "var(--fs-display-l)" }}>This page isn&rsquo;t part of the collection.</h1>
-      <p className="u-lead">
-        The link may be old, or the piece may have moved. The doors are still open.
-      </p>
-      <p style={{ display: "flex", gap: "1.5rem", marginTop: "0.5rem" }}>
-        <Link href="/" className="u-underline">
-          Home
+      <div>
+        <p style={{ fontSize: "0.75rem", letterSpacing: "0.2em", textTransform: "uppercase" }}>
+          404
+        </p>
+        <p style={{ margin: "0.75rem 0 1.5rem", fontSize: "1.1rem" }}>This page doesn&rsquo;t exist.</p>
+        <Link href="/" style={{ textDecoration: "underline" }}>
+          Return home
         </Link>
-        <Link href="/jewelry" className="u-underline">
-          All jewelry
-        </Link>
-        <Link href="/collections" className="u-underline">
-          Collections
-        </Link>
-      </p>
+      </div>
     </div>
   );
 }

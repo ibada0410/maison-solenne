@@ -3,7 +3,6 @@
 import { useRouter, useSearchParams } from "next/navigation";
 import { useMemo } from "react";
 import type { Product } from "@/content/types";
-import { collections } from "@/content/collections";
 import { Reveal } from "@/components/anim/Reveal";
 import { ProductCard } from "./ProductCard";
 import styles from "./Catalogue.module.css";
@@ -34,7 +33,13 @@ function metalKey(metal: string): string {
   return "gold";
 }
 
-export function Catalogue({ products }: { products: Product[] }) {
+export function Catalogue({
+  products,
+  collectionNames,
+}: {
+  products: Product[];
+  collectionNames: Record<string, string>;
+}) {
   const router = useRouter();
   const params = useSearchParams();
 
@@ -81,7 +86,7 @@ export function Catalogue({ products }: { products: Product[] }) {
           />
           <FilterGroup
             label="Collection"
-            options={collections.map((c) => ({ key: c.slug, label: c.name }))}
+            options={Object.entries(collectionNames).map(([key, label]) => ({ key, label }))}
             value={collection}
             onChange={(v) => setParam("collection", v)}
           />
@@ -117,7 +122,11 @@ export function Catalogue({ products }: { products: Product[] }) {
         <div className={styles.grid}>
           {results.map((p, i) => (
             <Reveal key={p.slug}>
-              <ProductCard product={p} priority={i < 3} />
+              <ProductCard
+                product={p}
+                collectionLabel={collectionNames[p.collection] ?? p.collection}
+                priority={i < 3}
+              />
             </Reveal>
           ))}
         </div>

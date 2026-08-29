@@ -1,6 +1,9 @@
+"use client";
+
 import Image from "next/image";
-import { getImage } from "@/content/images";
 import { cn } from "@/lib/utils";
+import { useImageManifest } from "@/lib/images/ImageManifestContext";
+import { resolveImage, toneFor } from "@/lib/images/manifest";
 import { PlaceholderArt } from "./PlaceholderArt";
 import styles from "./Artwork.module.css";
 
@@ -16,20 +19,15 @@ type ArtworkProps = {
   brief?: boolean;
 };
 
-const DARK_HINTS = ["hero", "nocturne", "solstice", "craft", "campaign", "atelier", "grey-spinel"];
-
-function toneFor(slot: string, override: ArtworkProps["tone"]): "dark" | "light" {
-  if (override && override !== "auto") return override;
-  return DARK_HINTS.some((h) => slot.includes(h)) ? "dark" : "light";
-}
-
 /**
- * Every photograph in the site goes through here. When the manifest has a real
- * file it renders an optimised next/image; until then, a struck placeholder.
- * The parent element sizes and positions this — Artwork always fills it.
+ * Every photograph in the site goes through here. Resolves its slot against the
+ * live image manifest (Supabase, via context) with the committed seed as
+ * fallback: a real file renders an optimised next/image, otherwise a struck
+ * placeholder. The parent element sizes and positions this — Artwork fills it.
  */
 export function Artwork({ slot, sizes = "100vw", priority, className, tone = "auto", brief }: ArtworkProps) {
-  const entry = getImage(slot);
+  const manifest = useImageManifest();
+  const entry = resolveImage(manifest, slot);
   const resolvedTone = toneFor(slot, tone);
 
   return (

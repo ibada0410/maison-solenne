@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { AnimatePresence, motion } from "motion/react";
 import { useCallback, useEffect, useRef, useState } from "react";
-import { nav, site, type NavItem } from "@/content/site";
+import type { NavItem, SiteMeta } from "@/content/types";
 import { useCart, cartCount } from "@/lib/cart";
 import { DUR, EASE_LUX } from "@/lib/motion";
 import { cn } from "@/lib/utils";
@@ -13,7 +13,7 @@ import { AssayMark } from "@/components/ui/AssayMark";
 import { MobileMenu } from "./MobileMenu";
 import styles from "./Header.module.css";
 
-export function Header() {
+export function Header({ site, nav }: { site: SiteMeta; nav: NavItem[] }) {
   const pathname = usePathname();
   const [scrolled, setScrolled] = useState(false);
   const [openPanel, setOpenPanel] = useState<string | null>(null);
@@ -153,7 +153,7 @@ export function Header() {
 
       {active && <div className={styles.backdrop} onClick={() => setOpenPanel(null)} aria-hidden />}
 
-      <MobileMenu open={mobileOpen} onClose={() => setMobileOpen(false)} />
+      <MobileMenu nav={nav} open={mobileOpen} onClose={() => setMobileOpen(false)} />
     </>
   );
 }

@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { journal } from "@/content/journal";
+import { getJournal } from "@/lib/data";
 import { PageIntro } from "@/components/site/PageIntro";
 import { Reveal } from "@/components/anim/Reveal";
 import { Artwork } from "@/components/media/Artwork";
@@ -15,7 +15,8 @@ export const metadata: Metadata = {
 const fmt = (iso: string) =>
   new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
 
-export default function JournalPage() {
+export default async function JournalPage() {
+  const journal = await getJournal();
   return (
     <>
       <PageIntro

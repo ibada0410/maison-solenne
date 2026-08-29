@@ -1,5 +1,4 @@
-import { featuredProducts } from "@/content/products";
-import { collectionName } from "@/content/collections";
+import { getFeaturedProducts, getCollectionNames } from "@/lib/data";
 import { formatPrice, ordinal } from "@/lib/utils";
 import { Reveal } from "@/components/anim/Reveal";
 import { Headline } from "@/components/anim/Headline";
@@ -8,8 +7,9 @@ import { SectionMark } from "@/components/ui/SectionMark";
 import { ArrowLink } from "@/components/ui/ArrowLink";
 import styles from "./home.module.css";
 
-export function FeaturedPieces() {
-  const pieces = featuredProducts().slice(0, 3);
+export async function FeaturedPieces() {
+  const [all, names] = await Promise.all([getFeaturedProducts(), getCollectionNames()]);
+  const pieces = all.slice(0, 3);
 
   return (
     <section className={styles.section} data-ground="ivory" aria-labelledby="featured-h">
@@ -38,7 +38,7 @@ export function FeaturedPieces() {
                   <span className={styles.pieceIndex}>{ordinal(i + 1)}</span>
                   <h3 className={styles.pieceName}>{p.name}</h3>
                   <p className={styles.pieceSpec}>
-                    <span>{collectionName(p.collection)}</span>
+                    <span>{names[p.collection] ?? p.collection}</span>
                     <span>{p.metal}</span>
                     {p.stones !== "None" ? <span>{p.stones}</span> : null}
                     <span>{formatPrice(p.price)}</span>

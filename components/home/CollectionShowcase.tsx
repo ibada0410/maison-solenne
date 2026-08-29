@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
-import { collections } from "@/content/collections";
+import type { Collection } from "@/content/types";
 import { usePrefersReducedMotion } from "@/hooks/usePrefersReducedMotion";
 import { gsap, ScrollTrigger } from "@/lib/gsap";
 import { Artwork } from "@/components/media/Artwork";
@@ -11,9 +11,8 @@ import { ArrowLink } from "@/components/ui/ArrowLink";
 import { ordinal } from "@/lib/utils";
 import styles from "./CollectionShowcase.module.css";
 
-const SHOW = collections.slice(0, 3); // Aurelia, Tessera, Nocturne
-
-export function CollectionShowcase() {
+export function CollectionShowcase({ collections }: { collections: Collection[] }) {
+  const SHOW = collections.slice(0, 3); // Aurelia, Tessera, Nocturne
   const reduced = usePrefersReducedMotion();
   const root = useRef<HTMLElement>(null);
   const [active, setActive] = useState(0);

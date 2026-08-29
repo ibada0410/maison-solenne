@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { collections } from "@/content/collections";
+import { getCollections } from "@/lib/data";
 import { PageIntro } from "@/components/site/PageIntro";
 import { CollectionRow } from "@/components/collections/CollectionRow";
 import styles from "@/components/collections/collections.module.css";
@@ -10,7 +10,8 @@ export const metadata: Metadata = {
     "Five lines from Maison Solenne — Aurelia, Tessera, Nocturne, Ligne and Solstice. Each with its own temperament.",
 };
 
-export default function CollectionsPage() {
+export default async function CollectionsPage() {
+  const collections = await getCollections();
   return (
     <>
       <PageIntro

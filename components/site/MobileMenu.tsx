@@ -3,13 +3,21 @@
 import Link from "next/link";
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect } from "react";
-import { nav } from "@/content/site";
+import type { NavItem } from "@/content/types";
 import { DUR, EASE_LUX, STAGGER } from "@/lib/motion";
 import { lockScroll, unlockScroll } from "@/lib/scroll-lock";
 import { AssayMark } from "@/components/ui/AssayMark";
 import styles from "./MobileMenu.module.css";
 
-export function MobileMenu({ open, onClose }: { open: boolean; onClose: () => void }) {
+export function MobileMenu({
+  nav,
+  open,
+  onClose,
+}: {
+  nav: NavItem[];
+  open: boolean;
+  onClose: () => void;
+}) {
   useEffect(() => {
     if (!open) return;
     lockScroll();

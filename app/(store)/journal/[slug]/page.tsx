@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { journal, journalBySlug } from "@/content/journal";
+import { getJournalEntry } from "@/lib/data";
 import { Artwork } from "@/components/media/Artwork";
 import { SectionMark } from "@/components/ui/SectionMark";
 import { ArrowLink } from "@/components/ui/ArrowLink";
@@ -8,13 +8,9 @@ import styles from "@/components/journal/journal.module.css";
 
 type Params = { slug: string };
 
-export function generateStaticParams() {
-  return journal.map((e) => ({ slug: e.slug }));
-}
-
 export async function generateMetadata({ params }: { params: Promise<Params> }): Promise<Metadata> {
   const { slug } = await params;
-  const e = journalBySlug(slug);
+  const e = await getJournalEntry(slug);
   if (!e) return {};
   return { title: e.title, description: e.dek };
 }
@@ -24,7 +20,7 @@ const fmt = (iso: string) =>
 
 export default async function JournalArticle({ params }: { params: Promise<Params> }) {
   const { slug } = await params;
-  const e = journalBySlug(slug);
+  const e = await getJournalEntry(slug);
   if (!e) notFound();
 
   return (

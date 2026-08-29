@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
-import { collections, collectionBySlug } from "@/content/collections";
-import { productsInCollection } from "@/content/products";
+import { getCollection, getProductsInCollection } from "@/lib/data";
 import { Artwork } from "@/components/media/Artwork";
 import { Reveal } from "@/components/anim/Reveal";
 import { SectionMark } from "@/components/ui/SectionMark";
@@ -11,27 +10,23 @@ import styles from "@/components/collections/collections.module.css";
 
 type Params = { slug: string };
 
-export function generateStaticParams() {
-  return collections.map((c) => ({ slug: c.slug }));
-}
-
 export async function generateMetadata({
   params,
 }: {
   params: Promise<Params>;
 }): Promise<Metadata> {
   const { slug } = await params;
-  const c = collectionBySlug(slug);
+  const c = await getCollection(slug);
   if (!c) return {};
   return { title: c.name, description: c.description };
 }
 
 export default async function CollectionPage({ params }: { params: Promise<Params> }) {
   const { slug } = await params;
-  const c = collectionBySlug(slug);
+  const c = await getCollection(slug);
   if (!c) notFound();
 
-  const items = productsInCollection(c.slug);
+  const items = await getProductsInCollection(c.slug);
 
   return (
     <>
@@ -54,7 +49,7 @@ export default async function CollectionPage({ params }: { params: Promise<Param
           <div className={styles.grid}>
             {items.map((p, i) => (
               <Reveal key={p.slug}>
-                <ProductCard product={p} priority={i < 2} />
+                <ProductCard product={p} collectionLabel={c.name} priority={i < 2} />
               </Reveal>
             ))}
           </div>

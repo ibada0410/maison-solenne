@@ -4,12 +4,19 @@ import Link from "next/link";
 import { useRouter, useSearchParams } from "next/navigation";
 import { useMemo, useState } from "react";
 import type { JournalEntry, Product } from "@/content/types";
-import { collectionName } from "@/content/collections";
 import { ProductCard } from "@/components/product/ProductCard";
 import { Reveal } from "@/components/anim/Reveal";
 import styles from "./SearchView.module.css";
 
-export function SearchView({ products, journal }: { products: Product[]; journal: JournalEntry[] }) {
+export function SearchView({
+  products,
+  journal,
+  collectionNames,
+}: {
+  products: Product[];
+  journal: JournalEntry[];
+  collectionNames: Record<string, string>;
+}) {
   const router = useRouter();
   const params = useSearchParams();
   const [q, setQ] = useState(params.get("q") ?? "");
@@ -19,7 +26,7 @@ export function SearchView({ products, journal }: { products: Product[]; journal
   const matchedProducts = useMemo(() => {
     if (!term) return [];
     return products.filter((p) =>
-      [p.name, collectionName(p.collection), p.metal, p.stones, p.category, p.line]
+      [p.name, collectionNames[p.collection] ?? p.collection, p.metal, p.stones, p.category, p.line]
         .join(" ")
         .toLowerCase()
         .includes(term),
@@ -69,7 +76,11 @@ export function SearchView({ products, journal }: { products: Product[]; journal
               <div className={styles.grid}>
                 {matchedProducts.map((p) => (
                   <Reveal key={p.slug}>
-                    <ProductCard product={p} sizes="(max-width: 700px) 100vw, 22vw" />
+                    <ProductCard
+                      product={p}
+                      collectionLabel={collectionNames[p.collection] ?? p.collection}
+                      sizes="(max-width: 700px) 100vw, 22vw"
+                    />
                   </Reveal>
                 ))}
               </div>

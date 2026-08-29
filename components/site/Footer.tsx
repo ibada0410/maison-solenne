@@ -1,10 +1,10 @@
 import Link from "next/link";
-import { footer, site } from "@/content/site";
+import type { FooterConfig, SiteMeta } from "@/content/types";
 import { AssayMark } from "@/components/ui/AssayMark";
 import { NewsletterField } from "./NewsletterField";
 import styles from "./Footer.module.css";
 
-export function Footer() {
+export function Footer({ site, footer }: { site: SiteMeta; footer: FooterConfig }) {
   const year = new Date().getFullYear();
   return (
     <footer className={styles.footer}>

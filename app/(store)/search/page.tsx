@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Suspense } from "react";
-import { products } from "@/content/products";
-import { journal } from "@/content/journal";
+import { getProducts, getJournal, getCollectionNames } from "@/lib/data";
 import { SearchView } from "@/components/search/SearchView";
 
 export const metadata: Metadata = {
@@ -9,11 +8,16 @@ export const metadata: Metadata = {
   description: "Search the collections and the journal.",
 };
 
-export default function SearchPage() {
+export default async function SearchPage() {
+  const [products, journal, collectionNames] = await Promise.all([
+    getProducts(),
+    getJournal(),
+    getCollectionNames(),
+  ]);
   return (
     <div className="u-container u-page">
       <Suspense fallback={null}>
-        <SearchView products={products} journal={journal} />
+        <SearchView products={products} journal={journal} collectionNames={collectionNames} />
       </Suspense>
     </div>
   );
