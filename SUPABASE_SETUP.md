@@ -26,7 +26,7 @@ first time it reads from an empty project.
 
 | Value | Env var |
 |---|---|
-| Project URL | `NEXT_PUBLIC_SUPABASE_URL` |
+| Project URL | `SUPABASE_URL` |
 | `service_role` key (under "Project API keys", click reveal) | `SUPABASE_SERVICE_ROLE_KEY` |
 
 The `service_role` key is a secret. It is only ever used on the server. Never
@@ -37,7 +37,7 @@ prefix it with `NEXT_PUBLIC_`.
 **Local:** create `.env.local` in the project root:
 
 ```
-NEXT_PUBLIC_SUPABASE_URL=https://xxxx.supabase.co
+SUPABASE_URL=https://xxxx.supabase.co
 SUPABASE_SERVICE_ROLE_KEY=eyJhbGc...
 ADMIN_PASSWORD=something-strong
 ADMIN_SESSION_SECRET=a-long-random-string

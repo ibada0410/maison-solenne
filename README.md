@@ -27,7 +27,7 @@ site's forms. It stores data in **Supabase** (Postgres + Storage).
   the content in `content/seed/*.json` and `/admin` is read-only.
 - **To enable editing:** follow **[`SUPABASE_SETUP.md`](./SUPABASE_SETUP.md)** —
   create a free project, run `supabase/schema.sql`, set four env vars
-  (`NEXT_PUBLIC_SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `ADMIN_PASSWORD`,
+  (`SUPABASE_URL`, `SUPABASE_SERVICE_ROLE_KEY`, `ADMIN_PASSWORD`,
   `ADMIN_SESSION_SECRET` — see `.env.example`).
 - Edits are live on the next page load: `app/(store)/layout.tsx` sets
   `dynamic = "force-dynamic"` and every page reads through `lib/data/`.

@@ -28,7 +28,7 @@ export default async function PanelLayout({ children }: { children: React.ReactN
         {!connected && (
           <div className="admin-banner">
             <strong>Editing is disabled until Supabase is connected.</strong>
-            Set <code>NEXT_PUBLIC_SUPABASE_URL</code> and <code>SUPABASE_SERVICE_ROLE_KEY</code> (see{" "}
+            Set <code>SUPABASE_URL</code> and <code>SUPABASE_SERVICE_ROLE_KEY</code> (see{" "}
             <code>SUPABASE_SETUP.md</code>). Until then the panel shows the built-in seed content and
             saving is turned off.
           </div>

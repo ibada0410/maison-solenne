@@ -16,6 +16,17 @@
 .admin a {
   color: inherit;
 }
+/* buttons rendered as links must not inherit body text colour (was black-on-black) */
+.admin a.admin-btn {
+  color: var(--ivory, #f4f1ea);
+  text-decoration: none;
+}
+.admin a.admin-btn--ghost {
+  color: var(--ink, #0b0b0a);
+}
+.admin a.admin-btn--danger {
+  color: #9a2c2c;
+}
 
 /* ── login ─────────────────────────────────────────────────────────────── */
 .admin-login {
